@@ -1,6 +1,6 @@
 Hints or symptoms of the errors during Mac start up issues can be found by diagnosis and check when the Mac Book is in the booting process and its gets fail to work normally.
 
-Problems in MacBook related to the battery, Wi-Fi internet connections, hard drive, power supply, logic board, corrupted OS or a trouble with the user account.  MacBooks are reliable machines, but like many of us, they get irritable due to continuous issues.Being apart where the problems are occurring is a method to find out the solutions. Opened external peripherals such as disk drives, printer, connecting ports help to know about the cause.
+Problems in MacBook related to the battery, Wi-Fi internet connections, hard drive, power supply, logic board, corrupted OS or a trouble with the user account.  MacBooks are reliable machines, but like many of us, they get irritable due to continuous issues. Being apart where the problems are occurring is a method to find out the solutions. Opened external peripherals such as disk drives, printer, connecting ports help to know about the cause.
 
 The following questions will help you to narrow down the reason for your MacBook’s inactivity:
 
