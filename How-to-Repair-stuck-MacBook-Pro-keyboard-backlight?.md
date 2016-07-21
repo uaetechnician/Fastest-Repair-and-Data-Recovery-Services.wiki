@@ -1,4 +1,5 @@
 ![McaBook Pro Repair](http://cdn.osxdaily.com/wp-content/uploads/2014/12/mac-keyboard-keypad-not-working-fix.jpg)
+
 Problems and MacBook Pro device is not a match made anyway in heaven. Genuinely, if you don’t take action instantly, your MacBook Pro can be dead very quickly. While using MacBook Pro keyboard sometimes, it stops working or becomes unresponsive due to which users becomes helpless to type any single letter on the screen.
 
 Sometimes, due to avoiding the minor problems, it can result in severing issues. So if you want to use you MacBook Pro for the longer time that it actually deserves, then never ignore its any kind of faults. This is a very brief blog post, provided in the hope that it can support to save someone time that is wasted by doing wrong tricks to fix keyboard getting stopped responding.
